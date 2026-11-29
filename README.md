@@ -1,0 +1,12 @@
+# PulseWireFixer (v0.1 Beta)
+
+A lightweight, native KDE/Qt6 tool for Linux that fixes common Flatpak audio, microphone, and PipeWire/PulseAudio sandbox issues with a single click.
+
+## What it fixes
+- **Automatic App Detection:** Scans installed Flatpak apps and detects Java/OpenAL, Wine/Proton/SDL games, Audio/Video studio tools, and Electron/WebEngine browsers.
+- **One-Click Audio Fix:** Applies the required PipeWire, PulseAudio, portal, and audio driver overrides—and restarts the app automatically.
+- **Easy Reset:** Revert any Flatpak app back to its default sandbox permissions with one click.
+- **System Audio Restart:** Restart `pipewire`, `pipewire-pulse`, and `wireplumber` directly from the UI.
+
+## Note (v0.1 Beta)
+This is an early `v0.1` release focused on **Flatpak sandbox permissions, audio driver routing, and PipeWire/WirePlumber services**. It does not fix hardware/kernel driver bugs or muted system output devices. Found a bug or an app that isn't detected properly? Feel free to open an Issue!
